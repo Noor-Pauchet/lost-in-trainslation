@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lost in Tra(i)nslation - PRTT</title>
+
+  <link href="./dist/output.css" rel="stylesheet">
+
+  <!-- Jouw extra CSS-bestanden -->
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="assets/flexboxes.css">
+  <link rel="stylesheet" href="assets/nav.css">
+  <link rel="stylesheet" href="assets/typography.css">
+
+<style>
+/* Algemene styling */
+body {
+     background-image: url(assets/images/afbeelding\ 1.jpg);
+    background-size: cover;          /* vult het hele scherm */
+    background-position: center;     /* centreert de afbeelding */
+    background-repeat: no-repeat;    /* geen herhaling */
+    background-attachment: fixed;    /* blijft staan bij scrollen */
+
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Grote titel */
+header h1 {
+    text-align: center;
+    font-size: 3rem;
+    margin-top: 50px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+.pdf-button {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 10px 18px;
+    background-color: rgba(255, 255, 255, 0.613);
+    color: #000;
+    font-weight: bold;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.pdf-button:hover {
+    background-color: #e89b87;
+    transform: scale(1.05);
+}
+/* Ondertitel (dropdown label) */
+header h2 {
+    text-align: center;
+    margin-bottom: 20px;
+  
+}
+
+/* Naam bovenaan links */
+.author-box {
+    padding: 15px 25px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+/* Dropdown styling */
+.dropdown-container {
+    text-align: center;
+    margin-top: 20px;
+}
+
+select {
+    padding: 10px 15px;
+    font-size: 1.1rem;
+    border-radius: 5px;
+    border: none;
+    background-color: #bcbded;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.7);
+    text-align: center;
+    padding: 12px 0;
+    font-size: 0.9rem;
+}
+
+.text-card {
+    width: 70%;
+    margin: 40px auto;
+    background-color: rgba(255, 255, 255, 0.7);
+    padding: 25px;
+    border-radius: 20px;
+    border: 2px  rgba(255, 255, 255, 0.7);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.text-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.text-card p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+
+</style>
+
+</head>
+
+<body>
+
+    <!-- Naam -->
+    <div class="author-box">
+        Noor Pauchet 1GDM1
+    </div>
+
+    <!-- Titel -->
+    <header>
+        <h1>Lost in Tra(i)nslation - PRTT</h1>
+         <a href="assets/pdfs/2526_PRTT_PauchetN_projectdocumentatie.pdf"
+             target="_blank"
+            class="pdf-button">
+            PDF Ontwerpdocumentatie
+            </a>
+        <h2>Volg mijn proces</h2>
+    </header>
+
+    <!-- Dropdown weken -->
+    <div class="dropdown-container">
+        <select onchange="if(this.value) window.location.href=this.value;">
+            <option value="">Kies uw week</option>
+            <option value="indexweek1.html">Week 1</option>
+            <option value="indexweek2.html">Week 2</option>
+            <option value="indexweek3.html">Week 3</option>
+            <option value="indexweek4.html">Week 4</option>
+            <option value="indexweek5.html">Week 5</option>
+            <option value="indexweek6.html">Week 6</option>
+            <option value="indexweek7.html">Week 7</option>
+            <option value="indexweek8.html">Week 8</option>
+            <option value="indexweek9.html">Week 9</option>
+            <option value="indexweek10.html">Week 10</option>
+            <option value="indexweek11.html">Week 11</option>
+            <option value="indexweek12.html">Week 12</option>
+        </select>
+    </div>
+    <div class="text-card">
+    <h3>De opdracht</h3>
+    <p>
+       In dit opleidingsonderdeel werk ik stap voor stap aan een concreet project: het ontwerpen van een eigen meertalig informatiesysteem voor een Belgisch treinstation. Omdat België een complex taallandschap heeft, moet mijn ontwerp duidelijk en bruikbaar zijn voor reizigers in het Nederlands, Frans en Duits (en eventueel extra talen).
+
+        Ik zorg ervoor dat de informatie logisch opgebouwd is, goed leesbaar blijft en ondersteund wordt met pictogrammen waar nodig. Ik heb deze website gemaakt om mijn projectdocumentatie weer te geven. Dit doe ik telkens door mijn werkproces per week bij te houden en aan de hand van afbeeldingen toe te lichten. 
+    </p>
+</div>
+
+    <footer>
+        Made by Noor Pauchet – Grafisch en Digitale Media – AP Hogeschool Antwerpen
+    <a href="https://github.com/Noor-Pauchet/finaal_pauchetn.git" class="text-blue-600 hover:text-blue-800 underline mt-1">
+    Github link
+  </a>
+    </footer>
+
+</body>
+</html>

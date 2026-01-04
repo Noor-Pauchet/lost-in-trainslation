@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tailwind Fonts Overview</title>
+  <link href="./dist/output.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="assets/flexboxes.css">
+  <link rel="stylesheet" href="assets/nav.css">
+  <link rel="stylesheet" href="assets/typography.css">
+  <style>
+body{
+   font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background-image: url("assets/images/afbeelding 1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    padding: 40px 20px 40px;
+    text-align: center;
+}
+/* Container stydivng */
+.container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  background-color: rgb(255, 154, 59);
+  padding: 5px;
+  gap: 5px; 
+  margin-left: 0; /* LINKS tegen de rand */
+  margin-top: 10px; /* kleine ruimte onder de titel */
+}
+.container div {
+  background-color: rgba(255, 255, 255, 0.613);
+  color: rgb(0, 0, 0);
+  padding: 10px;
+  font-size: 30px;
+  font-family: arial;
+  text-align:center;
+}
+.title {
+    font-family:'Arial';
+    font-size: 1em;
+    font-weight: bold;
+    text-transform: capitalize;
+    margin-top: 2em;
+}
+/* Grote titel */
+header h1 {
+    text-align: center;
+    font-size: 3rem;
+    margin-top: 40px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+.pdf-button {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 10px 18px;
+    background-color: rgba(255, 255, 255, 0.613);
+    color: #000;
+    font-weight: bold;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.pdf-button:hover {
+    background-color: #e89b87;
+    transform: scale(1.05);
+}
+.dropdown-container {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    padding: 10px 18px;
+}
+select {
+    padding: 10px 15px;
+    font-size: 1.1rem;
+    border-radius: 5px;
+    border: none;
+    background-color: #bcbded;
+    cursor: pointer;
+}
+/* Ondertitel (dropdown label) */
+header h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+/* Home knop styling */
+.home-button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #f0f0f0;
+    color: #000;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s, color 0.3s;
+}
+/* Container van de knop */
+.home-container {
+    display: inline-block;
+    padding: 10px 15px;
+    border: 2px solid #e7c590; /* kaderkleur */
+    border-radius: 15px; /* afgeronde hoeken */
+    background-color: #fff7e0; /* lichte achtergrondkleur */
+    text-align: center;
+    margin: 20px auto;
+}
+.text-card {
+    width: 70%;
+    margin: 40px auto;
+    background-color: rgba(255, 255, 255, 0.613);
+    padding: 25px;
+    border-radius: 20px;
+    border: 2px solid rgba(255, 255, 255, 0.613);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.text-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.text-card p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.7);
+    text-align: center;
+    padding: 12px 0;
+    font-size: 0.9rem;
+}
+.author-box {
+    padding: 15px 25px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+</style>
+</head>
+<body>
+   
+        
+        <page>
+           <header>
+        <h1>Ontwerpdocumentatie</h1>
+        <a href="assets/pdfs/2526_PRTT_PauchetN_projectdocumentatie.pdf"
+             target="_blank"
+            class="pdf-button">
+            PDF Ontwerpdocumentatie
+            </a>
+                   <!-- Dropdown weken -->
+    <div class="dropdown-container">
+        <select onchange="if(this.value) window.location.href=this.value;">
+            <option value="">Kies uw week</option>
+            <option value="indexweek1.html">Week 1</option>
+            <option value="indexweek2.html">Week 2</option>
+            <option value="indexweek3.html">Week 3</option>
+            <option value="indexweek4.html">Week 4</option>
+            <option value="indexweek5.html">Week 5</option>
+            <option value="indexweek6.html">Week 6</option>
+            <option value="indexweek7.html">Week 7</option>
+            <option value="indexweek8.html">Week 8</option>
+            <option value="indexweek9.html">Week 9</option>
+            <option value="indexweek10.html">Week 10</option>
+            <option value="indexweek11.html">Week 11</option>
+            <option value="indexweek12.html">Week 12</option>
+        </select>
+    </div>
+        <h2>Week 9</h2>
+    </header>
+             <div class="text-card">
+    <h3>Ontwerpdocumentatie</h3>
+    <p> 
+Deze week heb ik samen met mijn papa gezeten en samen hebben we het probleem gevonden waarom het uploaden op netlify niet lukte. Dit hebben we dan opgelost. Op school heb ik mijn figma schermen veel verbeterd en heb ik goede connecties kunnen leggen tussen de schermen. Vervolgens heb ik ook samen met meneer mijn websitee met tailwind kunnen verbeteren.   
+    </p>
+
+</div>
+           
+        <div style="text-align: center; margin: 20px 0;">
+    <a href="index.html" class="home-button">Home</a>
+</div>
+        </page>
+    </div>
+    <footer>
+        Made by Noor Pauchet – Grafisch en Digitale Media – AP Hogeschool Antwerpen
+    <a href="https://github.com/Noor-Pauchet/finaal_pauchetn.git" target="_blank" rel="noopener noreferrer"
+    class="text-blue-600 hover:text-blue-800 underline mt-1">
+    Github link
+  </a>
+    </footer>
+
+</body>
+</html>
